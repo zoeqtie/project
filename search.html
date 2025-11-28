@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ค้นหาของหาย / ของพบ - ระบบของหายได้คืน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="search">
+  <header class="site-header">
+    <div class="logo">🔍</div>
+    <div class="title">ระบบของหายได้คืน</div>
+    <nav class="nav">
+      <a href="index.html">หน้าแรก</a>
+      <a href="lost.html">แจ้งของหาย</a>
+      <a href="found.html">แจ้งของพบ</a>
+      <a href="search.html" class="active">ค้นหาของ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>ค้นหาของหาย / ของพบ</h1>
+
+      <form id="searchForm" class="search-form">
+        <div class="form-group">
+          <label for="searchQuery">คำค้นหา (ชื่อสิ่งของ / สถานที่ / เบอร์)</label>
+          <input type="text" id="searchQuery" placeholder="เช่น กระเป๋า, อาคาร 3, 08x">
+        </div>
+
+        <div class="form-group">
+          <label for="searchType">ประเภท</label>
+          <select id="searchType">
+            <option value="all">ทั้งหมด</option>
+            <option value="lost">ของหาย</option>
+            <option value="found">ของพบ</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn primary">ค้นหา</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>ผลการค้นหา</h2>
+      <table class="result-table">
+        <thead>
+          <tr>
+            <th>ประเภท</th>
+            <th>ชื่อสิ่งของ</th>
+            <th>สถานที่</th>
+            <th>วันที่</th>
+            <th>ติดต่อ</th>
+          </tr>
+        </thead>
+        <tbody id="resultBody">
+          <tr>
+            <td colspan="5" style="text-align:center;">ยังไม่มีข้อมูล</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    ระบบของหายได้คืน
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

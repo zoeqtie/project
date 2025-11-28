@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>แจ้งของพบ - ระบบของหายได้คืน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="found">
+  <header class="site-header">
+    <div class="logo">🔍</div>
+    <div class="title">ระบบของหายได้คืน</div>
+    <nav class="nav">
+      <a href="index.html">หน้าแรก</a>
+      <a href="lost.html">แจ้งของหาย</a>
+      <a href="found.html" class="active">แจ้งของพบ</a>
+      <a href="search.html">ค้นหาของ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>แจ้งของพบ</h1>
+      <form id="foundForm">
+        <div class="form-group">
+          <label for="foundItemName">ชื่อสิ่งของ</label>
+          <input type="text" id="foundItemName" required placeholder="เช่น กระเป๋าสตางค์สีดำ">
+        </div>
+
+        <div class="form-group">
+          <label for="foundDescription">รายละเอียด / ลักษณะเด่น</label>
+          <textarea id="foundDescription" rows="3" placeholder="ยี่ห้อ, สี, จุดสังเกต ฯลฯ"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="foundLocation">สถานที่ที่พบ</label>
+          <input type="text" id="foundLocation" required placeholder="เช่น หน้าอาคาร 3">
+        </div>
+
+        <div class="form-group">
+          <label for="foundDate">วันที่พบ</label>
+          <input type="date" id="foundDate" required>
+        </div>
+
+        <div class="form-group">
+          <label for="foundContact">ช่องทางติดต่อผู้เก็บได้</label>
+          <input type="text" id="foundContact" required placeholder="เบอร์โทร / Line / FB">
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">บันทึกการแจ้งของพบ</button>
+          <a href="index.html" class="btn outline">กลับหน้าแรก</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    ระบบของหายได้คืน
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
